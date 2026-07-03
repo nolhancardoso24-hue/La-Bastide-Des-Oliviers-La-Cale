@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nolhancardoso24-hue.github.io/La-Bastide-Des-Oliviers-La-Cale/sitemap.xml
